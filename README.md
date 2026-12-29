@@ -77,3 +77,6 @@
 <p align="center">
     <img src="https://github-readme-stats.vercel.app/api/top-langs?username=rahat123-code&show_icons=true&locale=en&layout=compact" alt="Rahat's most used languages" />
 </p>
+
+
+**Repositories:** 16 total
