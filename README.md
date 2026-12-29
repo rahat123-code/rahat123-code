@@ -79,4 +79,4 @@
 </p>
 
 
-**Repositories:** 16 total
+<p align="center"><img src="https://trophy.ryglcloud.net/?username=rahat123-code&amp;theme=onedark&amp;title=Experience,Commits&amp;column=2" alt="Experience and Commits trophies" width="220" height="110" /> <img src="./repositories-trophy.svg" alt="Repository trophy: 16 total" width="110" height="110" /></p>
