@@ -74,9 +74,4 @@
     <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code" />
 </p>
 
-<p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=rahat123-code&show_icons=true&locale=en&layout=compact" alt="Rahat's most used languages" />
-</p>
-
-
 <p align="center"><img src="https://trophy.ryglcloud.net/?username=rahat123-code&amp;theme=onedark&amp;title=Experience,Commits&amp;column=2" alt="Experience and Commits trophies" width="220" height="110" /> <img src="./repositories-trophy.svg" alt="Repository trophy: 16 total" width="110" height="110" /></p>
